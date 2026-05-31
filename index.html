@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Millimeter-Scale Magnetic Crawling Robots Based on 3D Cam Mechanisms</title>
+
+  <style>
+    :root {
+      --text: #222;
+      --muted: #666;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --border: #e6e8ec;
+      --accent: #2f5f9f;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .page-header {
+      background: linear-gradient(135deg, #1f3c73 0%, #3d6ea8 100%);
+      color: white;
+      padding: 72px 24px 92px;
+      text-align: center;
+    }
+
+    .page-header h1 {
+      max-width: 980px;
+      margin: 0 auto;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .author-name {
+      margin: 18px auto 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1.05rem;
+      font-weight: 400;
+      text-align: center;
+    }
+
+    .author-name {
+      margin: 16px auto 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1.05rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: -52px auto 64px;
+      padding: 0 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      padding: clamp(28px, 5vw, 54px);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 22px;
+      font-size: 1.55rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      color: #222;
+    }
+
+    p {
+      margin: 0 0 18px;
+    }
+
+    .intro p {
+      text-align: justify;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .intro p + p {
+      margin-top: 18px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .video-card {
+      background: #fafbfc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+
+    .video-card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    video {
+      width: 100%;
+      max-height: 560px;
+      display: block;
+      border-radius: 12px;
+      background: #000;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+    }
+
+    .details-intro {
+      color: var(--text);
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .pdf-viewer {
+      width: 100%;
+      height: 880px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #f8f9fa;
+      margin-top: 16px;
+      margin-bottom: 28px;
+    }
+
+    .details-extra {
+      color: var(--text);
+    }
+
+    .details-extra p {
+      color: var(--text);
+      text-align: left;
+      margin-bottom: 18px;
+    }
+
+    .details-extra ol {
+      color: var(--text);
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    .details-extra li {
+      color: var(--text);
+      margin-bottom: 14px;
+      padding-left: 4px;
+    }
+
+    .details-extra li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      max-width: 980px;
+      margin: 0 auto 40px;
+      padding: 0 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 720px) {
+      .page-header {
+        padding: 52px 18px 82px;
+      }
+
+      .container {
+        padding: 0 16px;
+        margin-bottom: 42px;
+      }
+
+      .card {
+        border-radius: 14px;
+      }
+
+      p {
+        text-align: left;
+      }
+
+      .video-card {
+        padding: 16px;
+      }
+
+      .pdf-viewer {
+        height: 620px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="page-header">
+    <h1>Millimeter-Scale Magnetic Crawling Robots Based on 3D Cam Mechanisms</h1>
+    <p class="author-name">Huimin Zhang</p>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <section class="intro">
+        <p>
+          Millimeter-scale magnetic robots are promising for minimally invasive biomedical applications. They can access confined anatomical environments and perform untethered locomotion under external magnetic actuation. However, scaling terrestrial legged robots down to the millimeter scale remains challenging. Existing miniature crawling robots often rely on onboard circuits, batteries, or motors. These components occupy limited robot volume and may raise safety concerns for in-vivo use. As the robot size decreases, integrating batteries and motors becomes increasingly difficult, and the available onboard energy and power density become severely constrained.
+        </p>
+
+        <p>
+          Fully circuit-free designs for millimeter-scale terrestrial legged robots remain limited. Inspired by circuit-free magnetic actuation in biomedical microrobotics, this project explores a cam-driven magnetic crawling robot without onboard electronics. The robot is actuated by an external rotating magnetic field. A 3D cam-follower mechanism converts one-dimensional shaft rotation into three-dimensional foot motion.
+        </p>
+
+        <p>
+          The key challenge is the inverse design of the 3D cam. To address this challenge, I developed a foot-trajectory-based cam design method that derives the corresponding cam pitch curves from a desired foot trajectory. This method links 3D cam mechanics, desired foot trajectory design, and cam pitch-curve layout to generate target crawling gaits. It provides a general design framework for cam-driven millimeter-scale magnetic crawling robots.
+        </p>
+
+        <p>
+          Multiple cam-driven magnetic crawling robot prototypes were developed to verify the proposed design framework. The embedded magnets were custom-ordered, while all other structural components were designed, printed, and assembled by me in the laboratory using resin-based 3D printing. These 3D-printed components include the cams, legs, and robot bodies. I used <em>ANYCUBIC Photon Mono X 6K</em> and <em>nanoArch P150</em> 3D printers, and tuned the printing parameters to achieve reliable fabrication and assembly of millimeter-scale printed components.
+        </p>
+      </section>
+
+      <section>
+        <h2>Demonstration Videos</h2>
+
+        <div class="video-grid">
+          <div class="video-card">
+            <h3>Video 1: Robotic-Arm-Mounted Electromagnetic Actuation</h3>
+            <p>
+              Locomotion actuated by a three-coil electromagnetic actuation module mounted on a robotic arm.
+            </p>
+            <video controls preload="metadata">
+              <source src="videos/locomotion-robotic-arm.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="video-card">
+            <h3>Video 2: Helmholtz Coil Actuation</h3>
+            <p>
+              Turning locomotion under a uniform rotating magnetic field generated by the Helmholtz coil system.
+            </p>
+            <video controls preload="metadata">
+              <source src="videos/turning-helmholtz-coils.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Details</h2>
+
+        <p class="details-intro">
+          More details are provided in the following Project Slides.
+        </p>
+
+        <iframe
+          class="pdf-viewer"
+          src="pdfs/small-scale-magnetic-robot-slides.pdf#zoom=62"
+          title="Project Slides PDF">
+        </iframe>
+
+        <div class="details-extra">
+          <p>
+            Additional implementation details will be updated later as time permits.
+          </p>
+
+          <ol>
+            <li>
+              More design details of different crawling robot prototypes, including 3D modeling, assembly, and simulation tips.
+            </li>
+
+            <li>
+              Magnetic actuation parameters, including magnetic-field strength, actuation frequency, and the direction of the rotating magnetic field.
+            </li>
+
+            <li>
+              3D printing parameters, including resin type, layer thickness, exposure time, support design, printing orientation, and post-processing procedures.
+            </li>
+
+            <li>
+              Quantitative crawling-performance metrics, including speed, stability, power efficiency, obstacle-crossing ability, and climbing capability.
+            </li>
+
+            <li>
+              Experimental environments, including flat surfaces, tubes, slopes, biomimetic 3D-printed trachea models, and dissected porcine lung/trachea samples.
+            </li>
+
+            <li>
+              Future plans, including further size reduction, closed-loop control, in-vivo experiments, and integration with biopsy or drug-delivery modules.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section>
+        <h2>Review Structure</h2>
+
+        <p class="details-intro">
+          If you are also interested in small-scale magnetic robots, this review structure may help you get an overview of the field.
+        </p>
+
+        <iframe
+          class="pdf-viewer"
+          src="pdfs/magnetic-robot-review-outline.pdf#zoom=100"
+          title="Review Structure PDF">
+        </iframe>
+
+        <div class="details-extra">
+          <p>
+            Note: The literature in this review was collected up to April 2023.
+          </p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    © Huimin Zhang
+  </footer>
+</body>
+</html>
